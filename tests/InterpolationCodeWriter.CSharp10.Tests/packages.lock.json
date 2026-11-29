@@ -22,11 +22,11 @@
       },
       "PolyfillLib": {
         "type": "Direct",
-        "requested": "[11.4.5, )",
-        "resolved": "11.4.5",
-        "contentHash": "oHHkfCRawaTQIOPHicZehshEPTrbR5qOH/XDjR/X/g2toqYywbabccWP2ZlqVeE4/LkD4MI5umbThAj6+c4Wug==",
+        "requested": "[12.0.0, )",
+        "resolved": "12.0.0",
+        "contentHash": "e/KPlul8I3Hge+UbdvTQwe52khzkLFwyslk+lf4fpq6tDUVij93OcGPhap4EuXK/Kj6GNMCS9xliay3WzlEF6w==",
         "dependencies": {
-          "Microsoft.Bcl.Memory": "10.0.12",
+          "Microsoft.Bcl.Memory": "11.0.0",
           "System.Memory": "4.6.3",
           "System.Runtime.CompilerServices.Unsafe": "6.1.2",
           "System.Threading.Tasks.Extensions": "4.6.3"
@@ -34,8 +34,8 @@
       },
       "Microsoft.Bcl.Memory": {
         "type": "Transitive",
-        "resolved": "10.0.12",
-        "contentHash": "nFYTvCdZYqQnSKzhw3V1wWjESFrN8sYk1WAXYQSAkC0vDoHYySouF569g/hx9RzUXiZjTWxZR7gr7zDodG+Ufg==",
+        "resolved": "11.0.0",
+        "contentHash": "fDc1TyuzrRiOYC/236zhciksJFvjR8EtvT1wO1oSeBWfn9P1/FQ7eo+8DH0q1B/d+kk4k4dZMVwyaAsVilRWXQ==",
         "dependencies": {
           "System.Memory": "4.6.3",
           "System.Runtime.CompilerServices.Unsafe": "6.1.2"
